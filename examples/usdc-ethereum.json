@@ -1,0 +1,21 @@
+{
+  "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "chain": "ethereum",
+  "chainId": 1,
+  "block": "26603994",
+  "codeSize": 2186,
+  "proxyType": "Transparent proxy (ZeppelinOS)",
+  "slotStandard": "ZeppelinOS",
+  "implementation": "0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+  "admin": "0x807a96288a1a408dbc13de2b1d087d10356395d2",
+  "adminIsContract": false,
+  "beacon": null,
+  "facets": null,
+  "upgradeable": true,
+  "verdict": "ZOS_TRANSPARENT",
+  "notes": [
+    "admin 0x807a96288a1a408dbc13de2b1d087d10356395d2 can replace the implementation at any time",
+    "values read from the pre-EIP-1967 org.zeppelinos.proxy.* slots — this proxy's implementation()/admin() getters revert for non-admin callers (ifAdmin guard)",
+    "WARNING: admin is an EOA — a single private key controls upgrades"
+  ]
+}

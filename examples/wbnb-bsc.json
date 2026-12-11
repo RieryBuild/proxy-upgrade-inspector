@@ -1,0 +1,20 @@
+{
+  "address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+  "chain": "bsc",
+  "chainId": 56,
+  "block": "138642850",
+  "codeSize": 3124,
+  "proxyType": "none",
+  "slotStandard": null,
+  "implementation": null,
+  "admin": null,
+  "adminIsContract": null,
+  "beacon": null,
+  "facets": null,
+  "upgradeable": false,
+  "verdict": "NOT_A_PROXY",
+  "notes": [
+    "no proxy markers: no EIP-1967 slots, no EIP-1167 bytecode, no diamond facets",
+    "logic is fixed in this contract — it cannot be swapped by a proxy upgrade (it may still self-destruct or have its own upgrade function)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+  "chain": "ethereum",
+  "chainId": 1,
+  "block": "26603992",
+  "codeSize": 11075,
+  "proxyType": "none",
+  "slotStandard": null,
+  "implementation": null,
+  "admin": null,
+  "adminIsContract": null,
+  "beacon": null,
+  "facets": null,
+  "upgradeable": false,
+  "verdict": "NOT_A_PROXY",
+  "notes": [
+    "no proxy markers: no EIP-1967 slots, no EIP-1167 bytecode, no diamond facets",
+    "logic is fixed in this contract — it cannot be swapped by a proxy upgrade (it may still self-destruct or have its own upgrade function)"
+  ]
+}
